@@ -1,0 +1,8 @@
+prefix=/home/missionplanning/catkin_ws/devel
+
+Name: ca2_ttk4192
+Description: Description of ca2_ttk4192
+Version: 0.0.0
+Cflags: -I/home/missionplanning/catkin_ws/devel/include
+Libs: -L${prefix}/lib -lca2_ttk4192
+Requires: rospy std_msgs message_runtime

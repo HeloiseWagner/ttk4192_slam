@@ -1,0 +1,8 @@
+prefix=/home/missionplanning/catkin_ws/devel
+
+Name: assigment4_ttk4192
+Description: Description of assigment4_ttk4192
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 
